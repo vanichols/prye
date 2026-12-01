@@ -104,9 +104,15 @@ d3 |>
   facet_wrap(~trt_name)
 
 
+# 4. sample_date is official ----------------------------------------------
+
+d4 <-
+  d3 |>
+  rename(sample_date = sample_date2)
+
 # write it ----------------------------------------------------------------
 
-sexy1_biomass <- d3
+sexy1_biomass <- d4
 
 usethis::use_data(sexy1_biomass, overwrite = TRUE)
 
