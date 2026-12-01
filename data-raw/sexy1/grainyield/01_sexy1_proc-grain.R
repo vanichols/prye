@@ -31,7 +31,8 @@ d1 <-
 
 d2 <-
   d1 |>
-  select(field_id, sea_name, trt_name, block, plot, data_type = name, value)
+  select(field_id, sea_name, trt_name, block, plot, data_type = name, value) |>
+  mutate(plot = as.character(plot))
 
 
 # write it ----------------------------------------------------------------
