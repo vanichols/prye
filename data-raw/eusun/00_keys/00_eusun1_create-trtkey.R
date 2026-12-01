@@ -1,10 +1,16 @@
 #--last updated 27 may 2026
+#--1 dec 2026 changed to new style to match sexy1
+
+load("data/sexy1_trtkey.rda")
+
+sexy1_trtkey
+
 
 #--want something simple
-# just trt_id: eusun1_24/25_p etc
-#      trt_name: p
-#      trt_desc: Perennial cereal rye...
-#
+#--field_id: eusun1
+#--sea_name: 24/25
+#--trt_name:
+#--trt_desc
 
 #--free form description, but using commas with crop, planting season, relevant treatment descriptions
 
@@ -19,7 +25,7 @@ rm(list = ls())
 
 #--eusun1
 d1 <-
-  read_excel("data-raw/eusun1/keys/Eusun-treatments-from-Casandra.xlsx", skip = 2) |>
+  read_excel("data-raw/eusun/00_keys/Eusun-treatments-from-Casandra.xlsx", skip = 2) |>
   select(trt_raw = Treatment) |>
   distinct()
 
@@ -43,13 +49,13 @@ d2 <-
   )
 
 
-# 3. trt_id ---------------------------------------------------------------
+# 3. add sea_name and field_id ---------------------------------------------------------------
 
-#--make a trt_id for the first year
 d3 <-
   d2 |>
   mutate(
-    trt_id = paste("eusun1", "24/25", trt_name, sep = "_"))
+    field_id = "eusun1",
+    sea_name = "24/25")
 
 
 
@@ -57,8 +63,18 @@ d3 <-
 
 d4 <-
   d3 |>
-  select(trt_name, trt_id, trt_raw, trt_desc, trt_desc) |>
+  select(field_id,
+         sea_name,
+         trt_raw,
+         trt_name,
+         trt_desc) |>
   arrange(trt_name)
+
+
+# 5. need to add the four plots we got samples from in 25/26 --------------
+
+###################
+
 
 # done --------------------------------------------------------------------
 

@@ -1,11 +1,12 @@
 #--last updated 27 may 2026
 
-#--want something simple
-# just plot_id: sexy1_101
-#      sea_id: sexy1_24/25
-#      plot: 101
-#      block: B1
-#      trt_name: p
+#--NOTE changed (27 jul) to:
+# field_id: eusun1
+# sea_name: 24/25
+# block: B1
+# plot: 101 (but as a character!)
+# trt_name; apmix
+
 
 library(tidyverse)
 library(readxl)
@@ -16,7 +17,6 @@ rm(list = ls())
 d0 <- read_csv("inst/extdata/eusun1_trtkey.csv")
 
 
-
 # ###############eusun1-24/25 ----------------------------------------------
 
 #--the plots have different treatments
@@ -24,7 +24,7 @@ d0 <- read_csv("inst/extdata/eusun1_trtkey.csv")
 #--rename the plots
 
 e1 <-
-  read_excel("data-raw/eusun1/keys/Eusun-treatments-from-Casandra.xlsx", sheet = "Grain", skip = 2) |>
+  read_excel("data-raw/eusun/00_keys/Eusun-treatments-from-Casandra.xlsx", sheet = "Grain", skip = 2) |>
   janitor::clean_names() |>
   select(plotraw = plot, treatment) |>
   #--make the plot unique for each treatment
@@ -60,14 +60,18 @@ e4 <-
 
 
 
-# put into format ---------------------------------------------------------
+# 5. put into format ---------------------------------------------------------
 
 e5 <-
   e4 |>
-  mutate(plot_id = paste("eusun1", plot, sep = "_"),
-         sea_id = "eusun1_24/25") |>
-  select(plot_id, sea_id, plot, block, trt_name) |>
+  mutate(field_id = "eusun1",
+         sea_name = "24/25") |>
+  select(field_id, sea_name, block, plot, trt_name) |>
   arrange(block)
+
+
+# 6. write ----------------------------------------------------------------
+
 
 eusun1_plotkey <- e5
 

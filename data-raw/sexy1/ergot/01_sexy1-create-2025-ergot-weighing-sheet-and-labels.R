@@ -44,7 +44,14 @@ d2 <-
 # write it ----------------------------------------------------------------
 
 d2 |>
-  write_xlsx("data-raw/sexy1/ergot/WEIGHING-SHEET_sexy1-ergot-samples.xlsx")
+  write_xlsx("data-raw/sexy1/ergot/WEIGHING-SHEET_sexy1-ergot-samples-2025.xlsx")
+
+# write labels ----------------------------------------------------------------
+
+d2 |>
+  select(-weight_in_grams) |>
+  write_xlsx("data-raw/sexy1/ergot/LABELS_sexy1-ergot-samples-for-WUR-2025.xlsx")
+
 
 
 
