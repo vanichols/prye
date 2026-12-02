@@ -97,7 +97,7 @@ d6 <-
 d7 <-
   d6 |>
   mutate(
-    data_type = "forage_kg_ha",
+    data_type = "py1_forage_kg_ha", #--production year 1 = py1
     value = value * 10)
 
 # 8. add sea_name ---------------------------------------------------------

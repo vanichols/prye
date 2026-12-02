@@ -1,6 +1,7 @@
 #--last updated 28 jul 2026
 #--last updated 14 sept 2026
 
+#--treatment names don't change over time! So 26s_pw1 can be measured in 2026 and 2027
 
 
 #--simple (see meta_plotkey for descriptions):
