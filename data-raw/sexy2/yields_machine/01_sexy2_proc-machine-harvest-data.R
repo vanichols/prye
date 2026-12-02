@@ -253,7 +253,7 @@ d8 <-
 
 d9 <-
   d8 |>
-  select(field_id, sea_name, trt_name, harvest_date, block, plot, name, value) |>
+  select(field_id, sea_name, harvestdate_ymd = harvest_date, plot, name, value) |>
   mutate(notes = ifelse(name == "machine_drystraw_Mgha", "Single pass combine straw harvest", NA))
 
 # write it ----------------------------------------------------------------
