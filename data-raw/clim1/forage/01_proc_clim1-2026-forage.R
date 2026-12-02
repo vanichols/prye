@@ -104,7 +104,8 @@ d7 <-
 
 d8 <-
   d7 |>
-  mutate(sea_name = "25/26") |>
+  mutate(sea_name = "25/26",
+         plot = as.character(plot)) |>
   select(field_id, sea_name, plot, data_type, sampledate_ymd, biomass_cat, value)
 
 
