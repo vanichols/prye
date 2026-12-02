@@ -1,7 +1,7 @@
 #--created: july 2026
 #--purpose: process the 2026 cadillac biomass harvest and separation anders and cecilie did
 
-#--last updated:
+#--last updated: 2 dec 2026, need to add season id
 
 
 library(tidyverse)
@@ -98,13 +98,20 @@ d7 <-
   d6 |>
   mutate(
     data_type = "forage_kg_ha",
-    value = value * 10) |>
-  select(field_id, block, plot, trt_name, data_type, sampledate_ymd, biomass_cat, value)
+    value = value * 10)
+
+# 8. add sea_name ---------------------------------------------------------
+
+d8 <-
+  d7 |>
+  mutate(sea_name = "25/26") |>
+  select(field_id, sea_name, plot, data_type, sampledate_ymd, biomass_cat, value)
+
 
 
 # 8. write it -------------------------------------------------------------
 
-clim1_forage <- d7
+clim1_forage <- d8
 
 
 usethis::use_data(clim1_forage, overwrite = TRUE)
