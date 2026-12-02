@@ -31,7 +31,7 @@ plot_size_ha <- 2.4 * 10 / 10000
 
 #--grain moisture and protein
 g1 <-
-  read_excel("data-raw/sexy2/yields_machine/raw-from-Odrive/Nit and TKV/Sexy 2-2 Nit.xlsx") |>
+  read_excel("data-raw/sexy2/harvest/raw-from-Odrive/Nit and TKV/Sexy 2-2 Nit.xlsx") |>
   janitor::clean_names()
 
 #--extract plot number from that garbled thing
@@ -83,12 +83,12 @@ g4 <-
 
 #--tkw, wasn't measured for every plot, apparently
 t1a <-
-  read_excel("data-raw/sexy2/yields_machine/raw-from-Odrive/Nit and TKV/Sexy 2-2_TKV.xlsx",
+  read_excel("data-raw/sexy2/harvest/raw-from-Odrive/Nit and TKV/Sexy 2-2_TKV.xlsx",
              sheet = "Annual") |>
   janitor::clean_names()
 
 t1b <-
-  read_excel("data-raw/sexy2/yields_machine/raw-from-Odrive/Nit and TKV/Sexy 2-2_TKV.xlsx",
+  read_excel("data-raw/sexy2/harvest/raw-from-Odrive/Nit and TKV/Sexy 2-2_TKV.xlsx",
              sheet = "Perennial") |>
   janitor::clean_names() |>
   mutate(x250_kernels = as.character(x250_kernels))
@@ -123,7 +123,7 @@ grainthings |>
 #--from Emma's package
 
 s1 <-
-  read_csv("data-raw/sexy2/yields_machine/raw-from-Odrive/straw_dry_content_sexy2.csv") |>
+  read_csv("data-raw/sexy2/harvest/raw-from-Odrive/straw_dry_content_sexy2.csv") |>
   mutate(straw_moisture_pct = 1 - dry_prop) |>
   select(trt_name = trt_id, straw_moisture_pct)
 
@@ -131,12 +131,12 @@ s1 <-
 
 #--annual
 a0 <-
-  read_excel("data-raw/sexy2/yields_machine/raw-from-Odrive/Annual Rye/2026 Annual harvest_Sexy rye 2.xlsx") |>
+  read_excel("data-raw/sexy2/harvest/raw-from-Odrive/Annual Rye/2026 Annual harvest_Sexy rye 2.xlsx") |>
   janitor::clean_names()
 
 #--perennial
 p0 <-
-  read_excel("data-raw/sexy2/yields_machine/raw-from-Odrive/Perennial Rye/Sexy 2-2 Perennial harvest.xlsx") |>
+  read_excel("data-raw/sexy2/harvest/raw-from-Odrive/Perennial Rye/Sexy 2-2 Perennial harvest.xlsx") |>
   janitor::clean_names()
 
 d <-

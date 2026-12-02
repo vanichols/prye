@@ -29,8 +29,8 @@ plot_size_ha <- 2.4 * 10 / 10000
 
 # 0. emma's data ----------------------------------------------------------
 
-load("data-raw/sexy1/yields_machine/2025_emma-grainyield.rda")
-load("data-raw/sexy1/yields_machine/op_yields.rda")
+load("data-raw/sexy1/harvest/2025_emma-grainyield.rda")
+load("data-raw/sexy1/harvest/op_yields.rda")
 op_yields
 
 #--remove south side of plot 309, remove all 203 and 2012 plots
