@@ -13,11 +13,18 @@ rm(list = ls())
 #--has same treatments as sexy1, handmade
 #--pull out the unique treatments
 #--sexy2x2 has same treatments as sexy1x1
-d0 <-
+draw <-
   read_excel("data-raw/sexy1/00_keys/sexy1-2024_eukey.xlsx", skip = 5) |>
   select(trt_name = trt_id) |>
   filter(!is.na(trt_name)) |>
   distinct()
+
+#--the plots were split into +N post harvest and not...
+d0 <-
+  draw |>
+  bind_rows(draw |>
+              mutate(trt_name = paste0(trt_name, "+N")))
+
 
 #--sexy2x2 - 25/26
 d1a <-
@@ -32,7 +39,9 @@ d1a <-
 d1b <-
   d0 |>
   add_row(trt_name = "p2") |>
+  add_row(trt_name = "p2+N") |>
   add_row(trt_name = "pcc2") |>
+  add_row(trt_name = "p2+N") |>
   mutate(
     field_id = "sexy2",
     sea_name = "26/27")
@@ -69,22 +78,24 @@ d2 <-
     trt_name == "oats" ~ "Oats as reset crop, planted in spring, 12.5 cm rows, no post-harvest cover crop, herbicides",
 
     trt_name == "p2" ~ "Second year of perennial cereal rye (P), planted in fall, 12.5 cm rows, no post-harvest cover crop, herbicides",
-    trt_name == "pcc2" ~ "Second year of perennial cereal rye (P), planted in fall, 12.5 cm rows, post-harvest cover crop mix, herbicides")
-)
+    trt_name == "pcc2" ~ "Second year of perennial cereal rye (P), planted in fall, 12.5 cm rows, post-harvest cover crop mix, herbicides",
+    TRUE ~ "trt+40 kg N/ha after grain harvest")
+  )
 
+d2
 
 # 3. add crop_name ----------------------------------------------------------
 
 #--multiple crops are separated by commas
-
+#--case_when stops when something is satisfied, put most specific cases first
 d3 <-
   d2 |>
   mutate(
     crop_name = case_when(
-      trt_name %in% c("p", "xp", "pcc", "xpcc", "p2", "pcc2") ~ "p",
-      trt_name %in% c("a", "xa", "acc", "xacc") ~ "a",
-      trt_name %in% c("aprows", "xaprows", "apmix", "xapmix") ~ "a, p",
-      trt_name == "oats" ~ "oats"
+      grepl("mix|rows", trt_name) ~ "a, p",
+      trt_name == "oats"          ~ "oats",
+      grepl("p", trt_name)        ~ "p",
+      grepl("a", trt_name)        ~ "a"
     )
   )
 
