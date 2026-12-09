@@ -1,4 +1,4 @@
-field_id,sea_name,trt_name,block,plot,sampledate_ymd2,data_type,biomass_cat,value
+field_id,sea_name,trt_name,block,plot,sampledate_ymd,data_type,biomass_cat,value
 sexy2,25/26,a,B1,112N,2026-10-22,fallbio_kgha,weeds,426.4
 sexy2,25/26,a,B1,112N,2026-10-22,fallbio_kgha,rye vo,6.2
 sexy2,25/26,a,B2,210N,2026-10-22,fallbio_kgha,weeds,707.4

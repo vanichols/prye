@@ -155,7 +155,8 @@ d15 <-
 d16 <-
   d8 |>
   bind_rows(d15) |>
-  arrange(block, plot, sampledate_ymd2, data_type, biomass_cat)
+  arrange(block, plot, sampledate_ymd2, data_type, biomass_cat) |>
+  rename(sampledate_ymd = sampledate_ymd2)
 
 
 # write it ----------------------------------------------------------------

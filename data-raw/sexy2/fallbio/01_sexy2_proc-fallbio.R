@@ -100,7 +100,7 @@ d6 <-
   left_join(sexy2_plotkey |> select(plot, block)) |>
   mutate(field_id = "sexy2",
          sea_name = "25/26") |>
-  select(field_id, sea_name, trt_name, block, plot, sampledate_ymd2, data_type, biomass_cat, value)
+  select(field_id, sea_name, trt_name, block, plot, sampledate_ymd = sampledate_ymd2, data_type, biomass_cat, value)
 
 
 # write it ----------------------------------------------------------------

@@ -108,7 +108,7 @@ d3 |>
 
 d4 <-
   d3 |>
-  rename(sample_date = sample_date2)
+  rename(sampledate_ymd = sample_date2)
 
 # write it ----------------------------------------------------------------
 

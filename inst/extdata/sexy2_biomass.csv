@@ -1,4 +1,4 @@
-field_id,sea_name,sample_date,plot,stem_frac,grain_frac,wholeplant_Mg_ha
+field_id,sea_name,sampledate_ymd,plot,stem_frac,grain_frac,wholeplant_Mg_ha
 sexy2,25/26,2026-04-13,110,NA,NA,0.4342
 sexy2,25/26,2026-04-13,111,NA,NA,0.46479999999999994
 sexy2,25/26,2026-04-13,112,NA,NA,0.348
