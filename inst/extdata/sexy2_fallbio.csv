@@ -1,0 +1,117 @@
+field_id,sea_name,trt_name,block,plot,sampledate_ymd2,data_type,biomass_cat,value
+sexy2,25/26,a,B1,112N,2026-10-22,fallbio_kgha,weeds,426.4
+sexy2,25/26,a,B1,112N,2026-10-22,fallbio_kgha,rye vo,6.2
+sexy2,25/26,a,B2,210N,2026-10-22,fallbio_kgha,weeds,707.4
+sexy2,25/26,a,B2,210N,2026-10-22,fallbio_kgha,rye vo,2.7
+sexy2,25/26,a,B3,308N,2026-10-22,fallbio_kgha,weeds,60.300000000000004
+sexy2,25/26,a,B3,308N,2026-10-22,fallbio_kgha,rye vo,64.1
+sexy2,25/26,a,B4,402N,2026-10-22,fallbio_kgha,weeds,236.4
+sexy2,25/26,a,B4,402N,2026-10-22,fallbio_kgha,rye vo,36.1
+sexy2,25/26,xa,B1,106N,2026-10-22,fallbio_kgha,weeds,955.1999999999999
+sexy2,25/26,xa,B1,106N,2026-10-22,fallbio_kgha,rye vo,8.399999999999999
+sexy2,25/26,xa,B2,206N,2026-10-22,fallbio_kgha,weeds,306.2
+sexy2,25/26,xa,B2,206N,2026-10-22,fallbio_kgha,rye vo,8
+sexy2,25/26,xa,B3,312N,2026-10-22,fallbio_kgha,weeds,707.2
+sexy2,25/26,xa,B3,312N,2026-10-22,fallbio_kgha,rye vo,5.1000000000000005
+sexy2,25/26,xa,B4,403N,2026-10-22,fallbio_kgha,weeds,504.7
+sexy2,25/26,xa,B4,403N,2026-10-22,fallbio_kgha,rye vo,29.500000000000004
+sexy2,25/26,acc,B1,111N,2026-10-22,fallbio_kgha,weeds,8.6
+sexy2,25/26,acc,B1,111N,2026-10-22,fallbio_kgha,rye vo,15.3
+sexy2,25/26,acc,B1,111N,2026-10-22,fallbio_kgha,oil,869.1999999999999
+sexy2,25/26,acc,B1,111N,2026-10-22,fallbio_kgha,pha,44.9
+sexy2,25/26,acc,B2,212N,2026-10-22,fallbio_kgha,weeds,152
+sexy2,25/26,acc,B2,212N,2026-10-22,fallbio_kgha,rye vo,3.9
+sexy2,25/26,acc,B2,212N,2026-10-22,fallbio_kgha,oil,1123.3
+sexy2,25/26,acc,B2,212N,2026-10-22,fallbio_kgha,pha,86
+sexy2,25/26,acc,B3,304N,2026-10-22,fallbio_kgha,weeds,86.7
+sexy2,25/26,acc,B3,304N,2026-10-22,fallbio_kgha,rye vo,2.4
+sexy2,25/26,acc,B3,304N,2026-10-22,fallbio_kgha,oil,1202.2
+sexy2,25/26,acc,B3,304N,2026-10-22,fallbio_kgha,pha,285
+sexy2,25/26,acc,B4,406N,2026-10-22,fallbio_kgha,weeds,29.4
+sexy2,25/26,acc,B4,406N,2026-10-22,fallbio_kgha,rye vo,3.8000000000000003
+sexy2,25/26,acc,B4,406N,2026-10-22,fallbio_kgha,oil,1039.1000000000001
+sexy2,25/26,acc,B4,406N,2026-10-22,fallbio_kgha,pha,86.19999999999999
+sexy2,25/26,xacc,B1,108N,2026-10-22,fallbio_kgha,weeds,135.70000000000002
+sexy2,25/26,xacc,B1,108N,2026-10-22,fallbio_kgha,rye vo,12.1
+sexy2,25/26,xacc,B1,108N,2026-10-22,fallbio_kgha,oil,359
+sexy2,25/26,xacc,B1,108N,2026-10-22,fallbio_kgha,pha,0
+sexy2,25/26,xacc,B2,207N,2026-10-22,fallbio_kgha,weeds,65.89999999999999
+sexy2,25/26,xacc,B2,207N,2026-10-22,fallbio_kgha,rye vo,6.5
+sexy2,25/26,xacc,B2,207N,2026-10-22,fallbio_kgha,oil,1048.8
+sexy2,25/26,xacc,B2,207N,2026-10-22,fallbio_kgha,pha,49.3
+sexy2,25/26,xacc,B3,301N,2026-10-22,fallbio_kgha,weeds,87
+sexy2,25/26,xacc,B3,301N,2026-10-22,fallbio_kgha,rye vo,9.5
+sexy2,25/26,xacc,B3,301N,2026-10-22,fallbio_kgha,oil,523.5
+sexy2,25/26,xacc,B3,301N,2026-10-22,fallbio_kgha,pha,37.2
+sexy2,25/26,xacc,B4,411N,2026-10-22,fallbio_kgha,weeds,66.7
+sexy2,25/26,xacc,B4,411N,2026-10-22,fallbio_kgha,rye vo,12.8
+sexy2,25/26,xacc,B4,411N,2026-10-22,fallbio_kgha,oil,1118.1000000000001
+sexy2,25/26,xacc,B4,411N,2026-10-22,fallbio_kgha,pha,115.19999999999999
+sexy2,25/26,p,B1,102N,2026-10-22,fallbio_kgha,weeds,168.29999999999998
+sexy2,25/26,p,B1,102N,2026-10-22,fallbio_kgha,rye vo,0
+sexy2,25/26,p,B1,102N,2026-10-22,fallbio_kgha,rye re,65.39999999999999
+sexy2,25/26,p+N,B1,102S,2026-10-22,fallbio_kgha,rye re,226.9
+sexy2,25/26,p,B2,211N,2026-10-22,fallbio_kgha,weeds,148.9
+sexy2,25/26,p,B2,211N,2026-10-22,fallbio_kgha,rye vo,0
+sexy2,25/26,p,B2,211N,2026-10-22,fallbio_kgha,rye re,73.2
+sexy2,25/26,p+N,B2,211S,2026-10-22,fallbio_kgha,rye re,284.59999999999997
+sexy2,25/26,p,B3,303N,2026-10-22,fallbio_kgha,weeds,10.3
+sexy2,25/26,p,B3,303N,2026-10-22,fallbio_kgha,rye vo,NA
+sexy2,25/26,p,B3,303N,2026-10-22,fallbio_kgha,rye re,113.39999999999999
+sexy2,25/26,p+N,B3,303S,2026-10-22,fallbio_kgha,rye re,353.6
+sexy2,25/26,p,B4,409N,2026-10-22,fallbio_kgha,weeds,48.300000000000004
+sexy2,25/26,p,B4,409N,2026-10-22,fallbio_kgha,rye vo,NA
+sexy2,25/26,p,B4,409N,2026-10-22,fallbio_kgha,rye re,230.3
+sexy2,25/26,p+N,B4,409S,2026-10-22,fallbio_kgha,rye re,146.6
+sexy2,25/26,xp,B1,107N,2026-10-22,fallbio_kgha,weeds,435.3
+sexy2,25/26,xp,B1,107N,2026-10-22,fallbio_kgha,rye vo,0
+sexy2,25/26,xp,B1,107N,2026-10-22,fallbio_kgha,rye re,44.800000000000004
+sexy2,25/26,xp,B2,209N,2026-10-22,fallbio_kgha,weeds,235.50000000000003
+sexy2,25/26,xp,B2,209N,2026-10-22,fallbio_kgha,rye vo,0
+sexy2,25/26,xp,B2,209N,2026-10-22,fallbio_kgha,rye re,20.2
+sexy2,25/26,xp,B3,311N,2026-10-22,fallbio_kgha,weeds,108.5
+sexy2,25/26,xp,B3,311N,2026-10-22,fallbio_kgha,rye vo,8.100000000000001
+sexy2,25/26,xp,B3,311N,2026-10-22,fallbio_kgha,rye re,81.8
+sexy2,25/26,xp,B4,408N,2026-10-22,fallbio_kgha,weeds,215.7
+sexy2,25/26,xp,B4,408N,2026-10-22,fallbio_kgha,rye vo,0
+sexy2,25/26,xp,B4,408N,2026-10-22,fallbio_kgha,rye re,85.10000000000001
+sexy2,25/26,pcc,B1,110N,2026-10-22,fallbio_kgha,weeds,165.1
+sexy2,25/26,pcc,B1,110N,2026-10-22,fallbio_kgha,rye vo,9.5
+sexy2,25/26,pcc,B1,110N,2026-10-22,fallbio_kgha,oil,134.60000000000002
+sexy2,25/26,pcc,B1,110N,2026-10-22,fallbio_kgha,pha,8.399999999999999
+sexy2,25/26,pcc,B1,110N,2026-10-22,fallbio_kgha,rye re,44.1
+sexy2,25/26,pcc,B2,205N,2026-10-22,fallbio_kgha,weeds,188.2
+sexy2,25/26,pcc,B2,205N,2026-10-22,fallbio_kgha,rye vo,0
+sexy2,25/26,pcc,B2,205N,2026-10-22,fallbio_kgha,oil,108.10000000000001
+sexy2,25/26,pcc,B2,205N,2026-10-22,fallbio_kgha,pha,3.8000000000000003
+sexy2,25/26,pcc,B2,205N,2026-10-22,fallbio_kgha,rye re,50.599999999999994
+sexy2,25/26,pcc,B3,309N,2026-10-22,fallbio_kgha,weeds,0.1
+sexy2,25/26,pcc,B3,309N,2026-10-22,fallbio_kgha,rye vo,0
+sexy2,25/26,pcc,B3,309N,2026-10-22,fallbio_kgha,oil,158.4
+sexy2,25/26,pcc,B3,309N,2026-10-22,fallbio_kgha,pha,3.5
+sexy2,25/26,pcc,B3,309N,2026-10-22,fallbio_kgha,rye re,96.8
+sexy2,25/26,pcc,B4,404N,2026-10-22,fallbio_kgha,weeds,28.700000000000003
+sexy2,25/26,pcc,B4,404N,2026-10-22,fallbio_kgha,rye vo,3.3
+sexy2,25/26,pcc,B4,404N,2026-10-22,fallbio_kgha,oil,243.00000000000003
+sexy2,25/26,pcc,B4,404N,2026-10-22,fallbio_kgha,pha,6.2
+sexy2,25/26,pcc,B4,404N,2026-10-22,fallbio_kgha,rye re,82.4
+sexy2,25/26,xpcc,B1,103N,2026-10-22,fallbio_kgha,weeds,169.7
+sexy2,25/26,xpcc,B1,103N,2026-10-22,fallbio_kgha,rye vo,13.700000000000001
+sexy2,25/26,xpcc,B1,103N,2026-10-22,fallbio_kgha,oil,44.1
+sexy2,25/26,xpcc,B1,103N,2026-10-22,fallbio_kgha,pha,0
+sexy2,25/26,xpcc,B1,103N,2026-10-22,fallbio_kgha,rye re,15.100000000000001
+sexy2,25/26,xpcc,B2,204N,2026-10-22,fallbio_kgha,weeds,655.9999999999999
+sexy2,25/26,xpcc,B2,204N,2026-10-22,fallbio_kgha,rye vo,NA
+sexy2,25/26,xpcc,B2,204N,2026-10-22,fallbio_kgha,oil,15.5
+sexy2,25/26,xpcc,B2,204N,2026-10-22,fallbio_kgha,pha,0
+sexy2,25/26,xpcc,B2,204N,2026-10-22,fallbio_kgha,rye re,11.5
+sexy2,25/26,xpcc,B3,302N,2026-10-22,fallbio_kgha,weeds,101.99999999999999
+sexy2,25/26,xpcc,B3,302N,2026-10-22,fallbio_kgha,rye vo,5.5
+sexy2,25/26,xpcc,B3,302N,2026-10-22,fallbio_kgha,oil,104
+sexy2,25/26,xpcc,B3,302N,2026-10-22,fallbio_kgha,pha,4.7
+sexy2,25/26,xpcc,B3,302N,2026-10-22,fallbio_kgha,rye re,41.8
+sexy2,25/26,xpcc,B4,401N,2026-10-22,fallbio_kgha,weeds,152.5
+sexy2,25/26,xpcc,B4,401N,2026-10-22,fallbio_kgha,rye vo,NA
+sexy2,25/26,xpcc,B4,401N,2026-10-22,fallbio_kgha,oil,167.5
+sexy2,25/26,xpcc,B4,401N,2026-10-22,fallbio_kgha,pha,NA
+sexy2,25/26,xpcc,B4,401N,2026-10-22,fallbio_kgha,rye re,99.70000000000002

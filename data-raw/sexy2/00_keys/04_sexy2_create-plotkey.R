@@ -8,6 +8,7 @@
 # plot: 101 (but as a character!)
 # trt_name; apmix
 
+#--NOTE on 9 dec added the split plot +N info
 
 library(readxl)
 library(tidyverse)
@@ -40,18 +41,34 @@ d1c <-
   d1b |>
   select(field_id, sea_name, block, plot, trt_name)
 
+#--after grain harvest, the plots were split in half, with one half receiving fertilizer
+d1d <-
+  d1c |>
+  mutate(plot = paste0(plot, "N"))
+
+d1e <-
+  d1c |>
+  mutate(plot = paste0(plot, "S"),
+         trt_name = paste0(trt_name, "+N"))
+
 #--final
-d1 <- d1c
+d1 <-
+  d1c |>
+  bind_rows(d1d) |>
+  bind_rows(d1e)
 
-# 2. sexy1 26/27 -------------------------------------------------------------
 
-#--start with d1
+# 2. sexy2 26/27 -------------------------------------------------------------
+
+#--start with d1c
 d2a <-
-  d1 |>
+  d1c |>
   rename(trt_name_old = trt_name,
          sea_name_old = sea_name)
 
 mixed_plots <- c("apmix", "aprows", "xapmix", "xaprows")
+
+#--NOTE that some of these failed...
 
 d2b <-
   d2a |>
